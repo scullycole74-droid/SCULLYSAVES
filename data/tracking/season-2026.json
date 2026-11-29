@@ -527,6 +527,14 @@
         "2026020427"
       ],
       "checkedAt": null
+    },
+    "2026-11-29": {
+      "date": "2026-11-29",
+      "gameIds": [
+        "2026020428",
+        "2026020429"
+      ],
+      "checkedAt": null
     }
   },
   "records": {
@@ -16442,10 +16450,16 @@
       "projectedShots": 29.115431940496418,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 34,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020417|NSH": {
       "recordId": "2026020417|NSH",
@@ -16469,10 +16483,16 @@
       "projectedShots": 26.03817936262986,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 21,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020418|NJD": {
       "recordId": "2026020418|NJD",
@@ -16500,10 +16520,16 @@
       "projectedShots": 30.89849694326504,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 30,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020418|WPG": {
       "recordId": "2026020418|WPG",
@@ -16527,10 +16553,16 @@
       "projectedShots": 25.52338951267536,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 31,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020419|NYR": {
       "recordId": "2026020419|NYR",
@@ -16554,10 +16586,16 @@
       "projectedShots": 28.32645234667136,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 29,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020419|CGY": {
       "recordId": "2026020419|CGY",
@@ -16581,10 +16619,16 @@
       "projectedShots": 26.866109996598066,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 30,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020420|PIT": {
       "recordId": "2026020420|PIT",
@@ -16611,10 +16655,16 @@
       "projectedShots": 28.776863554340792,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 41,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": true,
+        "40": true
+      }
     },
     "2026020420|TOR": {
       "recordId": "2026020420|TOR",
@@ -16638,10 +16688,16 @@
       "projectedShots": 27.540145668710487,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 17,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020421|CAR": {
       "recordId": "2026020421|CAR",
@@ -16665,10 +16721,16 @@
       "projectedShots": 30.150027862181982,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 37,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": true,
+        "40": false
+      }
     },
     "2026020421|OTT": {
       "recordId": "2026020421|OTT",
@@ -16692,10 +16754,16 @@
       "projectedShots": 23.641800918538262,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 25,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020422|STL": {
       "recordId": "2026020422|STL",
@@ -16719,10 +16787,16 @@
       "projectedShots": 27.500336613703602,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 15,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020422|WSH": {
       "recordId": "2026020422|WSH",
@@ -16749,10 +16823,16 @@
       "projectedShots": 28.949369519887455,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 33,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020423|PHI": {
       "recordId": "2026020423|PHI",
@@ -16776,10 +16856,16 @@
       "projectedShots": 26.82031325562626,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 22,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020423|NYI": {
       "recordId": "2026020423|NYI",
@@ -16803,10 +16889,16 @@
       "projectedShots": 26.388490739033806,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 26,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020424|DAL": {
       "recordId": "2026020424|DAL",
@@ -16830,10 +16922,16 @@
       "projectedShots": 25.894756933017337,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 28,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020424|UTA": {
       "recordId": "2026020424|UTA",
@@ -16857,10 +16955,16 @@
       "projectedShots": 25.955756704087467,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 39,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": true,
+        "40": false
+      }
     },
     "2026020425|COL": {
       "recordId": "2026020425|COL",
@@ -16893,10 +16997,16 @@
       "projectedShots": 31.06602643906915,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 28,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020425|SJS": {
       "recordId": "2026020425|SJS",
@@ -16920,10 +17030,16 @@
       "projectedShots": 26.755440208137465,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 30,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020426|LAK": {
       "recordId": "2026020426|LAK",
@@ -16947,10 +17063,16 @@
       "projectedShots": 27.011510736063205,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 31,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020426|ANA": {
       "recordId": "2026020426|ANA",
@@ -16974,10 +17096,16 @@
       "projectedShots": 26.420781232711924,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 34,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020427|SEA": {
       "recordId": "2026020427|SEA",
@@ -17001,10 +17129,16 @@
       "projectedShots": 26.74632930013615,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 21,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020427|EDM": {
       "recordId": "2026020427|EDM",
@@ -17026,6 +17160,122 @@
       "historicalSample": 2440,
       "historical35Rate": 0.14918032786885246,
       "projectedShots": 26.36981449692424,
+      "projectionMethod": "2025–26 league-venue shot-rate baseline",
+      "projectionReason": null,
+      "shotStatus": "FINAL",
+      "actualShots": 28,
+      "officialState": "OFF",
+      "gradedAt": "2026-11-29T10:10:06.830Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
+    },
+    "2026020428|CHI": {
+      "recordId": "2026020428|CHI",
+      "gameId": "2026020428",
+      "gameDate": "2026-11-29",
+      "home": "CHI",
+      "away": "MIN",
+      "attack": "CHI",
+      "defense": "MIN",
+      "startTimeUTC": "2026-11-29T19:00:00Z",
+      "snapshotUTC": "2026-11-29T10:10:06.830Z",
+      "dataThrough": "20261127",
+      "window": "season",
+      "modelVersion": "SCULLY v1.3",
+      "classif": "RED",
+      "scenario": "S01",
+      "qualifyingScenarios": [],
+      "reason": null,
+      "historicalSample": 2440,
+      "historical35Rate": 0.14918032786885246,
+      "projectedShots": 25.075197022777267,
+      "projectionMethod": "2025–26 league-venue shot-rate baseline",
+      "projectionReason": null,
+      "shotStatus": "PENDING",
+      "actualShots": null,
+      "officialState": null,
+      "gradedAt": null
+    },
+    "2026020428|MIN": {
+      "recordId": "2026020428|MIN",
+      "gameId": "2026020428",
+      "gameDate": "2026-11-29",
+      "home": "CHI",
+      "away": "MIN",
+      "attack": "MIN",
+      "defense": "CHI",
+      "startTimeUTC": "2026-11-29T19:00:00Z",
+      "snapshotUTC": "2026-11-29T10:10:06.830Z",
+      "dataThrough": "20261127",
+      "window": "season",
+      "modelVersion": "SCULLY v1.3",
+      "classif": "GREEN",
+      "scenario": "S08",
+      "qualifyingScenarios": [
+        "S08"
+      ],
+      "reason": null,
+      "historicalSample": 151,
+      "historical35Rate": 0.23841059602649006,
+      "projectedShots": 29.03257471078176,
+      "projectionMethod": "2025–26 league-venue shot-rate baseline",
+      "projectionReason": null,
+      "shotStatus": "PENDING",
+      "actualShots": null,
+      "officialState": null,
+      "gradedAt": null
+    },
+    "2026020429|BOS": {
+      "recordId": "2026020429|BOS",
+      "gameId": "2026020429",
+      "gameDate": "2026-11-29",
+      "home": "BOS",
+      "away": "VAN",
+      "attack": "BOS",
+      "defense": "VAN",
+      "startTimeUTC": "2026-11-29T22:00:00Z",
+      "snapshotUTC": "2026-11-29T10:10:06.830Z",
+      "dataThrough": "20261127",
+      "window": "season",
+      "modelVersion": "SCULLY v1.3",
+      "classif": "RED",
+      "scenario": "S01",
+      "qualifyingScenarios": [],
+      "reason": null,
+      "historicalSample": 2440,
+      "historical35Rate": 0.14918032786885246,
+      "projectedShots": 29.623641735295507,
+      "projectionMethod": "2025–26 league-venue shot-rate baseline",
+      "projectionReason": null,
+      "shotStatus": "PENDING",
+      "actualShots": null,
+      "officialState": null,
+      "gradedAt": null
+    },
+    "2026020429|VAN": {
+      "recordId": "2026020429|VAN",
+      "gameId": "2026020429",
+      "gameDate": "2026-11-29",
+      "home": "BOS",
+      "away": "VAN",
+      "attack": "VAN",
+      "defense": "BOS",
+      "startTimeUTC": "2026-11-29T22:00:00Z",
+      "snapshotUTC": "2026-11-29T10:10:06.830Z",
+      "dataThrough": "20261127",
+      "window": "season",
+      "modelVersion": "SCULLY v1.3",
+      "classif": "RED",
+      "scenario": "S01",
+      "qualifyingScenarios": [],
+      "reason": null,
+      "historicalSample": 2440,
+      "historical35Rate": 0.14918032786885246,
+      "projectedShots": 24.31180040320794,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
       "shotStatus": "PENDING",
