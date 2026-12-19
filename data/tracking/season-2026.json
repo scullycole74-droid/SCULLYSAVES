@@ -26808,10 +26808,16 @@
       "projectedShots": 30.450413954331093,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 39,
+      "officialState": "FINAL",
+      "gradedAt": "2026-12-19T19:43:17.954Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": true,
+        "40": false
+      }
     },
     "2026020567|BOS": {
       "recordId": "2026020567|BOS",
@@ -26835,10 +26841,16 @@
       "projectedShots": 25.965219126924026,
       "projectionMethod": "2025–26 league-venue shot-rate baseline",
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 29,
+      "officialState": "FINAL",
+      "gradedAt": "2026-12-19T19:43:17.954Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020568|FLA": {
       "recordId": "2026020568|FLA",
