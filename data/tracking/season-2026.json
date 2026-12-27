@@ -29945,10 +29945,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 28,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-27T23:40:58.762Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020612|PHI": {
       "recordId": "2026020612|PHI",
@@ -29972,10 +29978,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 21,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-27T23:40:58.762Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020614|STL": {
       "recordId": "2026020614|STL",
