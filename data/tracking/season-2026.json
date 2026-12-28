@@ -30011,10 +30011,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 29,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020614|NYR": {
       "recordId": "2026020614|NYR",
@@ -30038,10 +30044,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 19,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020613|CBJ": {
       "recordId": "2026020613|CBJ",
@@ -30065,10 +30077,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 28,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020613|EDM": {
       "recordId": "2026020613|EDM",
@@ -30092,10 +30110,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 29,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020615|MTL": {
       "recordId": "2026020615|MTL",
@@ -30119,10 +30143,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 31,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020615|DAL": {
       "recordId": "2026020615|DAL",
@@ -30146,10 +30176,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 18,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020616|NJD": {
       "recordId": "2026020616|NJD",
@@ -30173,10 +30209,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 34,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020616|BOS": {
       "recordId": "2026020616|BOS",
@@ -30200,10 +30242,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 16,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": false,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020617|NYI": {
       "recordId": "2026020617|NYI",
@@ -30227,10 +30275,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 28,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020617|OTT": {
       "recordId": "2026020617|OTT",
@@ -30254,10 +30308,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 31,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": false,
+        "40": false
+      }
     },
     "2026020618|ANA": {
       "recordId": "2026020618|ANA",
@@ -30281,10 +30341,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 25,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": false,
+        "35": false,
+        "40": false
+      }
     },
     "2026020618|COL": {
       "recordId": "2026020618|COL",
@@ -30308,10 +30374,16 @@
       "projectedShots": null,
       "projectionMethod": null,
       "projectionReason": null,
-      "shotStatus": "PENDING",
-      "actualShots": null,
-      "officialState": null,
-      "gradedAt": null
+      "shotStatus": "FINAL",
+      "actualShots": 38,
+      "officialState": "OFF",
+      "gradedAt": "2026-12-28T05:58:10.440Z",
+      "reached": {
+        "25": true,
+        "30": true,
+        "35": true,
+        "40": false
+      }
     }
   },
   "missed": {
